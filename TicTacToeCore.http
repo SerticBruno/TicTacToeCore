@@ -1,0 +1,6 @@
+@TicTacToeCore_HostAddress = http://localhost:5077
+
+GET {{TicTacToeCore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
